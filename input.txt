@@ -1,0 +1,42 @@
+Hello Team,
+
+Welcome to the CodeAlpha internal communication document.
+
+For general support, please contact:
+support@codealpha.tech
+helpdesk@codealpha.tech
+
+For internship-related queries, reach out to:
+internships@codealpha.tech
+training@codealpha.tech
+
+Personal contacts:
+Shivalingam Karre – shivalingam.karre@gmail.com
+Alternate email – shiva_karre123@yahoo.com
+
+Company contacts:
+hr@company.in
+careers@company.in
+info@startup.io
+admin@startup.io
+
+Sales and business:
+sales@business.com
+contact@business.org
+partners@business.co.in
+
+Invalid or incorrect email formats (should NOT be extracted):
+hello@
+@gmail.com
+test@gmail
+user@domain
+name@.com
+name@domain,com
+name@domain..com
+
+Random text:
+This document contains multiple email addresses scattered across different lines.
+The purpose is to test the email extraction automation script using Python and regex.
+
+Thank you,
+Admin Team
